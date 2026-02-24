@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "syslogger", "syslogger.csproj", "{4592F89E-E015-F33B-744A-8A4E7DF9C8FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4592F89E-E015-F33B-744A-8A4E7DF9C8FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4592F89E-E015-F33B-744A-8A4E7DF9C8FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4592F89E-E015-F33B-744A-8A4E7DF9C8FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4592F89E-E015-F33B-744A-8A4E7DF9C8FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFD51220-0C44-47DB-84EC-85C61FEF2A10}
+	EndGlobalSection
+EndGlobal
